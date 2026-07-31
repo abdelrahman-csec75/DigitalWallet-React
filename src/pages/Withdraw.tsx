@@ -151,7 +151,13 @@ const Withdraw = () => {
                             </div>
                         )}
 
-                        <button onClick={() => setSuccess(false); setAmount('');} className="btn-primary w-full py-4 bg-white text-dark hover:bg-slate-200">
+                        <button
+                            onClick={() => {
+                                setSuccess(false);
+                                setAmount('');
+                            }}
+                            className="btn-primary w-full py-4 bg-white text-dark hover:bg-slate-200"
+                        >
                             Back to Wallet
                         </button>
                     </motion.div>
