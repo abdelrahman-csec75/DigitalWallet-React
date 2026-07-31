@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useAuth } from '../Context/AuthContext';
 import { Banknote, Building2, Smartphone, MapPin, CheckCircle, ArrowRight, DollarSign } from 'lucide-react';
+import { cn } from '../components/Navigation';
 
 const OptionCard = ({ icon: Icon, title, description, active, onClick }: any) => (
     <button
@@ -26,7 +27,6 @@ const OptionCard = ({ icon: Icon, title, description, active, onClick }: any) =>
     </button>
 );
 
-import { cn } from '../components/Navigation';
 
 const Withdraw = () => {
     const { updateBalance, addTransaction } = useAuth();
@@ -151,7 +151,7 @@ const Withdraw = () => {
                             </div>
                         )}
 
-                        <button onClick={() => setSuccess(false) || setAmount('')} className="btn-primary w-full py-4 bg-white text-dark hover:bg-slate-200">
+                        <button onClick={() => setSuccess(false); setAmount('');} className="btn-primary w-full py-4 bg-white text-dark hover:bg-slate-200">
                             Back to Wallet
                         </button>
                     </motion.div>
